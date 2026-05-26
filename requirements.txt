@@ -1,0 +1,26 @@
+# NTUST MVC Lab 2025 — 五份作業共用最小依賴集
+# 每份 HW 各自的特有套件（seqeval / ultralytics 等）見子資料夾 README
+
+# HW1 (Kaggle 入門：House Prices + Titanic)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# HW2/3/4/5 (PyTorch)
+torch>=2.1
+torchvision>=0.16
+
+# HW2 (CIFAR-10 CNN + 形態學)
+opencv-python>=4.8
+
+# HW3 (BiLSTM + GloVe)
+tqdm>=4.66
+seqeval>=1.2.2
+
+# HW4 (BM25 + BERT Rescoring)
+transformers>=4.35
+ml_metrics>=0.1.4
+
+# HW5 (YOLO11n)
+ultralytics>=8.1

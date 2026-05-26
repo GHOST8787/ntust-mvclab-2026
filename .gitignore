@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights / training output (大檔，不入版控)
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Ultralytics 訓練輸出（保留 results/ 內的精選 PNG/CSV 即可）
+runs/
+yolo*.pt
+
+# Dataset / cache（自己 download script 跑就會生）
+data/
+cache/
+*.csv.gz
+glove.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Misc
+.env
+.env.local
