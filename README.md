@@ -30,7 +30,7 @@ Author: **GHOST8787** (Sunny Huang)
 ntust-mvclab-2026/
 ├── README.md                  ← 本檔（合集索引）
 ├── .gitignore
-├── requirements.txt           ← 五份作業共用的最小依賴集
+├── requirements.txt           ← 七份作業共用的最小依賴集
 ├── LICENSE                    ← MIT
 │
 ├── HW1-kaggle/                ← scikit-learn 兩題 Kaggle 入門
