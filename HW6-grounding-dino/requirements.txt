@@ -1,0 +1,24 @@
+# Core deep learning stack (CPU + Apple MPS supported out of the box)
+torch>=2.2
+torchvision>=0.17
+
+# Grounding DINO via HuggingFace
+transformers>=4.40
+accelerate>=0.30
+
+# Student detector
+ultralytics>=8.2
+
+# Evaluation
+torchmetrics>=1.3
+
+# Utilities
+pillow>=10.0
+matplotlib>=3.8
+numpy>=1.26
+tqdm>=4.66
+requests>=2.31
+
+# Notebook runtime
+jupyterlab>=4.0
+ipywidgets>=8.1
