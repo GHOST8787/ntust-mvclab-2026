@@ -1,6 +1,8 @@
-# NTUST MVC Lab 2025 — Coursework Portfolio
+**繁體中文** | [English](./README.en.md)
 
-National Taiwan University of Science and Technology — Multimedia & Computer Vision Lab, 2025 Spring.
+# NTUST MVC Lab 2026 — Coursework Portfolio
+
+National Taiwan University of Science and Technology — Multimedia & Computer Vision Lab, 2026 Spring.
 Author: **GHOST8787** (Sunny Huang)
 
 七份作業合集，從傳統機器學習一路到 Transformer / 開集偵測 / 語意分割全鏈走過一遍。
